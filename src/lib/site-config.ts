@@ -16,6 +16,7 @@ export const pricing = {
   buildPriceINR: 5999,
   hostingPriceINR: 1999,
   hostingCadence: "year" as const,
+  agencyPriceINR: 20000,
 };
 
 export function formatINR(amount: number) {

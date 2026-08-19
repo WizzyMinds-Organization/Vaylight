@@ -1,8 +1,13 @@
 import Reveal from "./Reveal";
+import { formatINR, pricing } from "@/lib/site-config";
 
 const rows = [
   { label: "Timeline", agency: "4–8 weeks", vaylight: "2–5 days" },
-  { label: "Cost", agency: "₹₹₹₹", vaylight: "₹" },
+  {
+    label: "Cost",
+    agency: formatINR(pricing.agencyPriceINR),
+    vaylight: formatINR(pricing.buildPriceINR),
+  },
   { label: "Process", agency: "Meetings, revisions, delays", vaylight: "One form, one build" },
 ];
 
